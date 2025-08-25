@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/estilo.css') }}">
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <section id="btn_adicionar">
+            <a href="/adicionar"><button type="submit" name="adicionar"><img src="{{url_for('static', filename='imgs/botao-adicionar.png')}}" alt=""></button></a>
+        </section>
+
+        <section id="btn_visualizar">
+            <a href="/visualizar"><button type="submit" name="visualizar"><img src="{{url_for('static', filename='imgs/olho.png')}}" alt=""></button></a>
+        </section>
+
+        <section id="btn_excluir">
+            <a href="/excluir"><button type="submit" name="excluir"><img src="{{url_for('static', filename='imgs/lixeira-de-reciclagem.png')}}" alt=""></button></a>
+        </section>        
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
